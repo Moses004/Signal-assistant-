@@ -1,0 +1,6 @@
+{
+  "name": "Trading Signal Assistant",
+  "description": "Advanced trading signal assistant with historical backtesting, technical analysis, automated simulated API executions, real-time alerts, and secure 2FA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
