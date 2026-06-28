@@ -1,4 +1,5 @@
 import React, { useState, useEffect, useMemo, useRef } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   TrendingUp, 
   TrendingDown, 
@@ -3627,6 +3628,7 @@ export default function App() {
         </div>
       )}
 
+      <Analytics />
     </div>
   );
 }
